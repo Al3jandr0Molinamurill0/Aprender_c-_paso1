@@ -1,0 +1,14 @@
+C:\Users\molin\source\repos\CASTING\CASTING\bin\Debug\net8.0\CASTING.exe
+C:\Users\molin\source\repos\CASTING\CASTING\bin\Debug\net8.0\CASTING.deps.json
+C:\Users\molin\source\repos\CASTING\CASTING\bin\Debug\net8.0\CASTING.runtimeconfig.json
+C:\Users\molin\source\repos\CASTING\CASTING\bin\Debug\net8.0\CASTING.dll
+C:\Users\molin\source\repos\CASTING\CASTING\bin\Debug\net8.0\CASTING.pdb
+C:\Users\molin\source\repos\CASTING\CASTING\obj\Debug\net8.0\CASTING.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\molin\source\repos\CASTING\CASTING\obj\Debug\net8.0\CASTING.AssemblyInfoInputs.cache
+C:\Users\molin\source\repos\CASTING\CASTING\obj\Debug\net8.0\CASTING.AssemblyInfo.cs
+C:\Users\molin\source\repos\CASTING\CASTING\obj\Debug\net8.0\CASTING.csproj.CoreCompileInputs.cache
+C:\Users\molin\source\repos\CASTING\CASTING\obj\Debug\net8.0\CASTING.dll
+C:\Users\molin\source\repos\CASTING\CASTING\obj\Debug\net8.0\refint\CASTING.dll
+C:\Users\molin\source\repos\CASTING\CASTING\obj\Debug\net8.0\CASTING.pdb
+C:\Users\molin\source\repos\CASTING\CASTING\obj\Debug\net8.0\CASTING.genruntimeconfig.cache
+C:\Users\molin\source\repos\CASTING\CASTING\obj\Debug\net8.0\ref\CASTING.dll
